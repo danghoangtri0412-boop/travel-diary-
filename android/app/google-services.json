@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "761511238176",
+    "firebase_url": "https://travel-diary-photo-memories-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "travel-diary-photo-memories",
+    "storage_bucket": "travel-diary-photo-memories.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:761511238176:android:eaa5c883da800bc6d0ba45",
+        "android_client_info": {
+          "package_name": "com.example.bc_baitaplon"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA7dWDfibqi7X4EdEqflhkB8j9TuLmnWM8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
